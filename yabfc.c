@@ -107,7 +107,7 @@ int main(int argc, char *argv[]) {
 		    .instruction = malloc(0)};
 
 		debugPrintf(2, "Program as read from file: ");
-		char readCharacter = 0;
+		int readCharacter = 0;
 		while ((readCharacter = fgetc(readFile)) != EOF) {
 			if (strchr(VALID_COMMANDS, readCharacter) != NULL) {
 				debugPrintf(2, "%c", readCharacter);
